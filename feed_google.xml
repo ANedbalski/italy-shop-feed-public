@@ -1210,8 +1210,6 @@
       <g:id>466_45</g:id>
       <g:item_group_id>466</g:item_group_id>
       <g:price>590.00 PLN</g:price>
-      <g:sale_price>501.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Leather Country</g:brand>
@@ -1240,8 +1238,6 @@
       <g:id>466_56</g:id>
       <g:item_group_id>466</g:item_group_id>
       <g:price>590.00 PLN</g:price>
-      <g:sale_price>501.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Leather Country</g:brand>
@@ -1978,8 +1974,6 @@
       <g:id>456_45</g:id>
       <g:item_group_id>456</g:item_group_id>
       <g:price>590.00 PLN</g:price>
-      <g:sale_price>501.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Leather Country</g:brand>
@@ -2014,8 +2008,6 @@
       <g:id>456_47</g:id>
       <g:item_group_id>456</g:item_group_id>
       <g:price>590.00 PLN</g:price>
-      <g:sale_price>501.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Leather Country</g:brand>
@@ -2050,8 +2042,6 @@
       <g:id>456_52</g:id>
       <g:item_group_id>456</g:item_group_id>
       <g:price>590.00 PLN</g:price>
-      <g:sale_price>501.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Leather Country</g:brand>
@@ -2086,8 +2076,6 @@
       <g:id>456_56</g:id>
       <g:item_group_id>456</g:item_group_id>
       <g:price>590.00 PLN</g:price>
-      <g:sale_price>501.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Leather Country</g:brand>
@@ -2122,8 +2110,6 @@
       <g:id>456_59</g:id>
       <g:item_group_id>456</g:item_group_id>
       <g:price>590.00 PLN</g:price>
-      <g:sale_price>501.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Leather Country</g:brand>
@@ -2304,8 +2290,6 @@
       <g:id>465_45</g:id>
       <g:item_group_id>465</g:item_group_id>
       <g:price>590.00 PLN</g:price>
-      <g:sale_price>501.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Leather Country</g:brand>
@@ -2335,8 +2319,6 @@
       <g:id>465_56</g:id>
       <g:item_group_id>465</g:item_group_id>
       <g:price>590.00 PLN</g:price>
-      <g:sale_price>501.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Leather Country</g:brand>
@@ -2575,14 +2557,64 @@
       <g:custom_label_0>other</g:custom_label_0>
     </item>
     <item>
+      <title>Skórzana torebka Leather Country croco — bordowa (duża)</title>
+      <description>Duża skórzana torebka Leather Country z faktury krokodyla, bordowa. Przestronna forma kuferka, obrotowe zapięcie, pasek i dwa uchwyty.</description>
+      <link>https://www.italy-shop.eu/Skorzana-torebka-Leather-Country-croco-bordowa-duza-p484</link>
+      <g:id>484_56</g:id>
+      <g:item_group_id>484</g:item_group_id>
+      <g:price>659.00 PLN</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Leather Country</g:brand>
+      <g:google_product_category>3032</g:google_product_category>
+      <g:product_type>Torebki</g:product_type>
+      <g:image_link>https://www.italy-shop.eu/images/ly453/7000-8000/Skorzana-torebka-Leather-Country-croco-bordowa-duza_%5B7368%5D_1200.jpg</g:image_link>
+      <g:additional_image_link>https://www.italy-shop.eu/images/ly453/7000-8000/Skorzana-torebka-Leather-Country-croco-bordowa-duza_%5B7364%5D_1200.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.italy-shop.eu/images/ly453/7000-8000/Skorzana-torebka-Leather-Country-croco-bordowa-duza_%5B7365%5D_1200.jpg</g:additional_image_link>
+      <g:color>Bordowy</g:color>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:material>Skóra lakierowana</g:material>
+      <g:product_highlight>Skóra naturalna tłoczona w krokodyla</g:product_highlight>
+      <g:product_highlight>Duża, przestronna forma kuferka</g:product_highlight>
+      <g:product_highlight>Obrotowe zapięcie, złote okucia</g:product_highlight>
+      <g:product_highlight>Dwa uchwyty + regulowany pasek</g:product_highlight>
+      <g:product_highlight>Made in Italy</g:product_highlight>
+      <g:custom_label_0>other</g:custom_label_0>
+    </item>
+    <item>
+      <title>Skórzana torebka Leather Country croco — brązowa</title>
+      <description>Skórzana torebka Leather Country z faktury krokodyla, 31×19×10 cm. Forma listonoszki, obrotowe zapięcie, długi pasek i uchwyt.</description>
+      <link>https://www.italy-shop.eu/Skorzana-torebka-Leather-Country-croco-brazowa-p483</link>
+      <g:id>483_52</g:id>
+      <g:item_group_id>483</g:item_group_id>
+      <g:price>539.00 PLN</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Leather Country</g:brand>
+      <g:google_product_category>3032</g:google_product_category>
+      <g:product_type>Torebki</g:product_type>
+      <g:image_link>https://www.italy-shop.eu/images/ly453/7000-8000/Skorzana-torebka-Leather-Country-croco-brazowa_%5B7367%5D_1200.jpg</g:image_link>
+      <g:additional_image_link>https://www.italy-shop.eu/images/ly453/7000-8000/Skorzana-torebka-Leather-Country-croco-brazowa_%5B7362%5D_1200.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.italy-shop.eu/images/ly453/7000-8000/Skorzana-torebka-Leather-Country-croco-brazowa_%5B7363%5D_1200.jpg</g:additional_image_link>
+      <g:color>Brązowy</g:color>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:material>Skóra lakierowana</g:material>
+      <g:product_highlight>Skóra naturalna tłoczona w krokodyla</g:product_highlight>
+      <g:product_highlight>Forma listonoszki z obrotowym zapięciem</g:product_highlight>
+      <g:product_highlight>Długi regulowany pasek + krótki uchwyt</g:product_highlight>
+      <g:product_highlight>Wymiary 31×19×10 cm</g:product_highlight>
+      <g:product_highlight>Złote okucia, Made in Italy</g:product_highlight>
+      <g:custom_label_0>other</g:custom_label_0>
+    </item>
+    <item>
       <title>Skórzane botki Lestrosa Ambra — czarne</title>
       <description>Skórzane botki Lestrosa Ambra w czerni: zaokrąglony nosek, wysoka cholewka, wygięty słupek 7 cm.</description>
       <link>https://www.italy-shop.eu/Skorzane-botki-Lestrosa-Ambra-czarne-p430</link>
       <g:id>430_45_40</g:id>
       <g:item_group_id>430</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -2611,8 +2643,6 @@
       <g:id>430_45_41</g:id>
       <g:item_group_id>430</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -2641,8 +2671,6 @@
       <g:id>430_45_42</g:id>
       <g:item_group_id>430</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -2671,8 +2699,6 @@
       <g:id>430_45_43</g:id>
       <g:item_group_id>430</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -2701,8 +2727,6 @@
       <g:id>430_45_44</g:id>
       <g:item_group_id>430</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -2881,8 +2905,6 @@
       <g:id>449_45_40</g:id>
       <g:item_group_id>449</g:item_group_id>
       <g:price>1050.00 PLN</g:price>
-      <g:sale_price>892.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -2916,8 +2938,6 @@
       <g:id>449_45_41</g:id>
       <g:item_group_id>449</g:item_group_id>
       <g:price>1050.00 PLN</g:price>
-      <g:sale_price>892.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -2951,8 +2971,6 @@
       <g:id>449_45_42</g:id>
       <g:item_group_id>449</g:item_group_id>
       <g:price>1050.00 PLN</g:price>
-      <g:sale_price>892.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -2986,8 +3004,6 @@
       <g:id>449_45_43</g:id>
       <g:item_group_id>449</g:item_group_id>
       <g:price>1050.00 PLN</g:price>
-      <g:sale_price>892.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -3021,8 +3037,6 @@
       <g:id>449_45_44</g:id>
       <g:item_group_id>449</g:item_group_id>
       <g:price>1050.00 PLN</g:price>
-      <g:sale_price>892.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -3056,8 +3070,6 @@
       <g:id>448_52_40</g:id>
       <g:item_group_id>448</g:item_group_id>
       <g:price>1050.00 PLN</g:price>
-      <g:sale_price>892.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -3087,8 +3099,6 @@
       <g:id>448_52_41</g:id>
       <g:item_group_id>448</g:item_group_id>
       <g:price>1050.00 PLN</g:price>
-      <g:sale_price>892.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -3118,8 +3128,6 @@
       <g:id>448_52_42</g:id>
       <g:item_group_id>448</g:item_group_id>
       <g:price>1050.00 PLN</g:price>
-      <g:sale_price>892.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -3149,8 +3157,6 @@
       <g:id>448_52_43</g:id>
       <g:item_group_id>448</g:item_group_id>
       <g:price>1050.00 PLN</g:price>
-      <g:sale_price>892.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -3180,8 +3186,6 @@
       <g:id>448_52_44</g:id>
       <g:item_group_id>448</g:item_group_id>
       <g:price>1050.00 PLN</g:price>
-      <g:sale_price>892.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -3211,8 +3215,6 @@
       <g:id>447_66_40</g:id>
       <g:item_group_id>447</g:item_group_id>
       <g:price>1050.00 PLN</g:price>
-      <g:sale_price>892.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-23T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -3242,8 +3244,6 @@
       <g:id>447_66_41</g:id>
       <g:item_group_id>447</g:item_group_id>
       <g:price>1050.00 PLN</g:price>
-      <g:sale_price>892.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-23T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -3273,8 +3273,6 @@
       <g:id>447_66_42</g:id>
       <g:item_group_id>447</g:item_group_id>
       <g:price>1050.00 PLN</g:price>
-      <g:sale_price>892.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-23T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -3304,8 +3302,6 @@
       <g:id>447_66_43</g:id>
       <g:item_group_id>447</g:item_group_id>
       <g:price>1050.00 PLN</g:price>
-      <g:sale_price>892.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-23T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -3335,8 +3331,6 @@
       <g:id>447_66_44</g:id>
       <g:item_group_id>447</g:item_group_id>
       <g:price>1050.00 PLN</g:price>
-      <g:sale_price>892.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-23T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -3366,8 +3360,6 @@
       <g:id>437_52_40</g:id>
       <g:item_group_id>437</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -3396,8 +3388,6 @@
       <g:id>437_52_41</g:id>
       <g:item_group_id>437</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -3426,8 +3416,6 @@
       <g:id>437_52_42</g:id>
       <g:item_group_id>437</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -3456,8 +3444,6 @@
       <g:id>437_52_43</g:id>
       <g:item_group_id>437</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -3486,8 +3472,6 @@
       <g:id>437_52_44</g:id>
       <g:item_group_id>437</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -3516,8 +3500,6 @@
       <g:id>458_52_40</g:id>
       <g:item_group_id>458</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -3543,8 +3525,6 @@
       <g:id>458_52_41</g:id>
       <g:item_group_id>458</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -3570,8 +3550,6 @@
       <g:id>458_52_42</g:id>
       <g:item_group_id>458</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -3597,8 +3575,6 @@
       <g:id>458_52_43</g:id>
       <g:item_group_id>458</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -3624,8 +3600,6 @@
       <g:id>458_52_44</g:id>
       <g:item_group_id>458</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -3651,8 +3625,6 @@
       <g:id>436_45_40</g:id>
       <g:item_group_id>436</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -3685,8 +3657,6 @@
       <g:id>436_45_41</g:id>
       <g:item_group_id>436</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -3719,8 +3689,6 @@
       <g:id>436_45_42</g:id>
       <g:item_group_id>436</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -3753,8 +3721,6 @@
       <g:id>436_45_43</g:id>
       <g:item_group_id>436</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -3787,8 +3753,6 @@
       <g:id>436_45_44</g:id>
       <g:item_group_id>436</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -3821,8 +3785,6 @@
       <g:id>442_52_40</g:id>
       <g:item_group_id>442</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -3851,8 +3813,6 @@
       <g:id>442_52_41</g:id>
       <g:item_group_id>442</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -3881,8 +3841,6 @@
       <g:id>442_52_42</g:id>
       <g:item_group_id>442</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -3911,8 +3869,6 @@
       <g:id>442_52_43</g:id>
       <g:item_group_id>442</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -3941,8 +3897,6 @@
       <g:id>442_52_44</g:id>
       <g:item_group_id>442</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -4126,8 +4080,6 @@
       <g:id>397_45_40</g:id>
       <g:item_group_id>397</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -4157,8 +4109,6 @@
       <g:id>397_45_41</g:id>
       <g:item_group_id>397</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -4188,8 +4138,6 @@
       <g:id>397_45_42</g:id>
       <g:item_group_id>397</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -4219,8 +4167,6 @@
       <g:id>397_45_43</g:id>
       <g:item_group_id>397</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -4250,8 +4196,6 @@
       <g:id>397_45_44</g:id>
       <g:item_group_id>397</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -4281,8 +4225,6 @@
       <g:id>478_58_40</g:id>
       <g:item_group_id>478</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -4312,8 +4254,6 @@
       <g:id>478_58_41</g:id>
       <g:item_group_id>478</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -4343,8 +4283,6 @@
       <g:id>478_58_42</g:id>
       <g:item_group_id>478</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -4374,8 +4312,6 @@
       <g:id>478_58_43</g:id>
       <g:item_group_id>478</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -4405,8 +4341,6 @@
       <g:id>478_58_44</g:id>
       <g:item_group_id>478</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -4754,8 +4688,6 @@
       <g:id>381_45_40</g:id>
       <g:item_group_id>381</g:item_group_id>
       <g:price>890.00 PLN</g:price>
-      <g:sale_price>756.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lancioni</g:brand>
@@ -4786,8 +4718,6 @@
       <g:id>381_45_41</g:id>
       <g:item_group_id>381</g:item_group_id>
       <g:price>890.00 PLN</g:price>
-      <g:sale_price>756.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lancioni</g:brand>
@@ -4818,8 +4748,6 @@
       <g:id>381_45_42</g:id>
       <g:item_group_id>381</g:item_group_id>
       <g:price>890.00 PLN</g:price>
-      <g:sale_price>756.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lancioni</g:brand>
@@ -4850,8 +4778,6 @@
       <g:id>381_45_43</g:id>
       <g:item_group_id>381</g:item_group_id>
       <g:price>890.00 PLN</g:price>
-      <g:sale_price>756.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lancioni</g:brand>
@@ -4882,8 +4808,6 @@
       <g:id>381_45_44</g:id>
       <g:item_group_id>381</g:item_group_id>
       <g:price>890.00 PLN</g:price>
-      <g:sale_price>756.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lancioni</g:brand>
@@ -5821,8 +5745,6 @@
       <g:id>460_45_40</g:id>
       <g:item_group_id>460</g:item_group_id>
       <g:price>1190.00 PLN</g:price>
-      <g:sale_price>1011.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -5851,8 +5773,6 @@
       <g:id>460_45_41</g:id>
       <g:item_group_id>460</g:item_group_id>
       <g:price>1190.00 PLN</g:price>
-      <g:sale_price>1011.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -5881,8 +5801,6 @@
       <g:id>460_45_42</g:id>
       <g:item_group_id>460</g:item_group_id>
       <g:price>1190.00 PLN</g:price>
-      <g:sale_price>1011.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -5911,8 +5829,6 @@
       <g:id>460_45_43</g:id>
       <g:item_group_id>460</g:item_group_id>
       <g:price>1190.00 PLN</g:price>
-      <g:sale_price>1011.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -5941,8 +5857,6 @@
       <g:id>460_45_44</g:id>
       <g:item_group_id>460</g:item_group_id>
       <g:price>1190.00 PLN</g:price>
-      <g:sale_price>1011.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -5971,8 +5885,6 @@
       <g:id>439_52_40</g:id>
       <g:item_group_id>439</g:item_group_id>
       <g:price>1190.00 PLN</g:price>
-      <g:sale_price>1011.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -6005,8 +5917,6 @@
       <g:id>439_52_41</g:id>
       <g:item_group_id>439</g:item_group_id>
       <g:price>1190.00 PLN</g:price>
-      <g:sale_price>1011.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -6039,8 +5949,6 @@
       <g:id>439_52_42</g:id>
       <g:item_group_id>439</g:item_group_id>
       <g:price>1190.00 PLN</g:price>
-      <g:sale_price>1011.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -6073,8 +5981,6 @@
       <g:id>439_52_43</g:id>
       <g:item_group_id>439</g:item_group_id>
       <g:price>1190.00 PLN</g:price>
-      <g:sale_price>1011.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -6107,8 +6013,6 @@
       <g:id>439_52_44</g:id>
       <g:item_group_id>439</g:item_group_id>
       <g:price>1190.00 PLN</g:price>
-      <g:sale_price>1011.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -6286,8 +6190,6 @@
       <g:id>401_52_40</g:id>
       <g:item_group_id>401</g:item_group_id>
       <g:price>1250.00 PLN</g:price>
-      <g:sale_price>1125.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-24T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -6323,8 +6225,6 @@
       <g:id>401_52_41</g:id>
       <g:item_group_id>401</g:item_group_id>
       <g:price>1250.00 PLN</g:price>
-      <g:sale_price>1125.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-24T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -6360,8 +6260,6 @@
       <g:id>401_52_42</g:id>
       <g:item_group_id>401</g:item_group_id>
       <g:price>1250.00 PLN</g:price>
-      <g:sale_price>1125.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-24T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -6397,8 +6295,6 @@
       <g:id>401_52_43</g:id>
       <g:item_group_id>401</g:item_group_id>
       <g:price>1250.00 PLN</g:price>
-      <g:sale_price>1125.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-24T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -6434,8 +6330,6 @@
       <g:id>401_52_44</g:id>
       <g:item_group_id>401</g:item_group_id>
       <g:price>1250.00 PLN</g:price>
-      <g:sale_price>1125.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-24T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -6471,8 +6365,6 @@
       <g:id>401_52_63</g:id>
       <g:item_group_id>401</g:item_group_id>
       <g:price>1250.00 PLN</g:price>
-      <g:sale_price>1125.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-24T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -6928,8 +6820,6 @@
       <g:id>452_58_40</g:id>
       <g:item_group_id>452</g:item_group_id>
       <g:price>1250.00 PLN</g:price>
-      <g:sale_price>1062.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -6959,8 +6849,6 @@
       <g:id>452_58_41</g:id>
       <g:item_group_id>452</g:item_group_id>
       <g:price>1250.00 PLN</g:price>
-      <g:sale_price>1062.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -6990,8 +6878,6 @@
       <g:id>452_58_42</g:id>
       <g:item_group_id>452</g:item_group_id>
       <g:price>1250.00 PLN</g:price>
-      <g:sale_price>1062.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -7021,8 +6907,6 @@
       <g:id>452_58_43</g:id>
       <g:item_group_id>452</g:item_group_id>
       <g:price>1250.00 PLN</g:price>
-      <g:sale_price>1062.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -7052,8 +6936,6 @@
       <g:id>452_58_44</g:id>
       <g:item_group_id>452</g:item_group_id>
       <g:price>1250.00 PLN</g:price>
-      <g:sale_price>1062.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -7083,8 +6965,6 @@
       <g:id>396_52_40</g:id>
       <g:item_group_id>396</g:item_group_id>
       <g:price>1200.00 PLN</g:price>
-      <g:sale_price>1020.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -7120,8 +7000,6 @@
       <g:id>396_52_41</g:id>
       <g:item_group_id>396</g:item_group_id>
       <g:price>1200.00 PLN</g:price>
-      <g:sale_price>1020.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -7157,8 +7035,6 @@
       <g:id>396_52_42</g:id>
       <g:item_group_id>396</g:item_group_id>
       <g:price>1200.00 PLN</g:price>
-      <g:sale_price>1020.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -7194,8 +7070,6 @@
       <g:id>396_52_43</g:id>
       <g:item_group_id>396</g:item_group_id>
       <g:price>1200.00 PLN</g:price>
-      <g:sale_price>1020.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -7231,8 +7105,6 @@
       <g:id>396_52_44</g:id>
       <g:item_group_id>396</g:item_group_id>
       <g:price>1200.00 PLN</g:price>
-      <g:sale_price>1020.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -7268,8 +7140,6 @@
       <g:id>410_45_40</g:id>
       <g:item_group_id>410</g:item_group_id>
       <g:price>1200.00 PLN</g:price>
-      <g:sale_price>1020.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -7298,8 +7168,6 @@
       <g:id>410_45_41</g:id>
       <g:item_group_id>410</g:item_group_id>
       <g:price>1200.00 PLN</g:price>
-      <g:sale_price>1020.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -7328,8 +7196,6 @@
       <g:id>410_45_42</g:id>
       <g:item_group_id>410</g:item_group_id>
       <g:price>1200.00 PLN</g:price>
-      <g:sale_price>1020.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -7358,8 +7224,6 @@
       <g:id>410_45_43</g:id>
       <g:item_group_id>410</g:item_group_id>
       <g:price>1200.00 PLN</g:price>
-      <g:sale_price>1020.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -7388,8 +7252,6 @@
       <g:id>410_45_44</g:id>
       <g:item_group_id>410</g:item_group_id>
       <g:price>1200.00 PLN</g:price>
-      <g:sale_price>1020.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -7890,8 +7752,6 @@
       <g:id>451_52_40</g:id>
       <g:item_group_id>451</g:item_group_id>
       <g:price>750.00 PLN</g:price>
-      <g:sale_price>637.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -7919,8 +7779,6 @@
       <g:id>451_52_41</g:id>
       <g:item_group_id>451</g:item_group_id>
       <g:price>750.00 PLN</g:price>
-      <g:sale_price>637.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -7948,8 +7806,6 @@
       <g:id>451_52_42</g:id>
       <g:item_group_id>451</g:item_group_id>
       <g:price>750.00 PLN</g:price>
-      <g:sale_price>637.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -7977,8 +7833,6 @@
       <g:id>451_52_43</g:id>
       <g:item_group_id>451</g:item_group_id>
       <g:price>750.00 PLN</g:price>
-      <g:sale_price>637.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -8006,8 +7860,6 @@
       <g:id>451_52_44</g:id>
       <g:item_group_id>451</g:item_group_id>
       <g:price>750.00 PLN</g:price>
-      <g:sale_price>637.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -8195,8 +8047,6 @@
       <g:id>404_52_40</g:id>
       <g:item_group_id>404</g:item_group_id>
       <g:price>990.00 PLN</g:price>
-      <g:sale_price>841.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Spaziomoda</g:brand>
@@ -8228,8 +8078,6 @@
       <g:id>404_52_41</g:id>
       <g:item_group_id>404</g:item_group_id>
       <g:price>990.00 PLN</g:price>
-      <g:sale_price>841.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Spaziomoda</g:brand>
@@ -8261,8 +8109,6 @@
       <g:id>404_52_42</g:id>
       <g:item_group_id>404</g:item_group_id>
       <g:price>990.00 PLN</g:price>
-      <g:sale_price>841.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Spaziomoda</g:brand>
@@ -8294,8 +8140,6 @@
       <g:id>404_52_43</g:id>
       <g:item_group_id>404</g:item_group_id>
       <g:price>990.00 PLN</g:price>
-      <g:sale_price>841.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Spaziomoda</g:brand>
@@ -8327,8 +8171,6 @@
       <g:id>404_52_44</g:id>
       <g:item_group_id>404</g:item_group_id>
       <g:price>990.00 PLN</g:price>
-      <g:sale_price>841.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Spaziomoda</g:brand>
@@ -8625,8 +8467,6 @@
       <g:id>428_45_40</g:id>
       <g:item_group_id>428</g:item_group_id>
       <g:price>1200.00 PLN</g:price>
-      <g:sale_price>1080.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-23T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -8658,8 +8498,6 @@
       <g:id>428_45_41</g:id>
       <g:item_group_id>428</g:item_group_id>
       <g:price>1200.00 PLN</g:price>
-      <g:sale_price>1080.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-23T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -8691,8 +8529,6 @@
       <g:id>428_45_42</g:id>
       <g:item_group_id>428</g:item_group_id>
       <g:price>1200.00 PLN</g:price>
-      <g:sale_price>1080.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-23T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -8724,8 +8560,6 @@
       <g:id>428_45_43</g:id>
       <g:item_group_id>428</g:item_group_id>
       <g:price>1200.00 PLN</g:price>
-      <g:sale_price>1080.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-23T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -8757,8 +8591,6 @@
       <g:id>428_45_44</g:id>
       <g:item_group_id>428</g:item_group_id>
       <g:price>1200.00 PLN</g:price>
-      <g:sale_price>1080.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-23T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -8790,8 +8622,6 @@
       <g:id>428_45_63</g:id>
       <g:item_group_id>428</g:item_group_id>
       <g:price>1200.00 PLN</g:price>
-      <g:sale_price>1080.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-23T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -8823,8 +8653,6 @@
       <g:id>469_45_40</g:id>
       <g:item_group_id>469</g:item_group_id>
       <g:price>1200.00 PLN</g:price>
-      <g:sale_price>1080.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-22T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -8856,8 +8684,6 @@
       <g:id>469_45_41</g:id>
       <g:item_group_id>469</g:item_group_id>
       <g:price>1200.00 PLN</g:price>
-      <g:sale_price>1080.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-22T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -8889,8 +8715,6 @@
       <g:id>469_45_42</g:id>
       <g:item_group_id>469</g:item_group_id>
       <g:price>1200.00 PLN</g:price>
-      <g:sale_price>1080.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-22T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -8922,8 +8746,6 @@
       <g:id>469_45_43</g:id>
       <g:item_group_id>469</g:item_group_id>
       <g:price>1200.00 PLN</g:price>
-      <g:sale_price>1080.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-22T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -8955,8 +8777,6 @@
       <g:id>469_45_44</g:id>
       <g:item_group_id>469</g:item_group_id>
       <g:price>1200.00 PLN</g:price>
-      <g:sale_price>1080.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-22T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -8988,8 +8808,6 @@
       <g:id>469_45_63</g:id>
       <g:item_group_id>469</g:item_group_id>
       <g:price>1200.00 PLN</g:price>
-      <g:sale_price>1080.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-22T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -9021,8 +8839,6 @@
       <g:id>455_58_40</g:id>
       <g:item_group_id>455</g:item_group_id>
       <g:price>1200.00 PLN</g:price>
-      <g:sale_price>1020.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -9052,8 +8868,6 @@
       <g:id>455_58_41</g:id>
       <g:item_group_id>455</g:item_group_id>
       <g:price>1200.00 PLN</g:price>
-      <g:sale_price>1020.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -9083,8 +8897,6 @@
       <g:id>455_58_42</g:id>
       <g:item_group_id>455</g:item_group_id>
       <g:price>1200.00 PLN</g:price>
-      <g:sale_price>1020.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -9114,8 +8926,6 @@
       <g:id>455_58_43</g:id>
       <g:item_group_id>455</g:item_group_id>
       <g:price>1200.00 PLN</g:price>
-      <g:sale_price>1020.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -9145,8 +8955,6 @@
       <g:id>455_58_44</g:id>
       <g:item_group_id>455</g:item_group_id>
       <g:price>1200.00 PLN</g:price>
-      <g:sale_price>1020.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -9174,8 +8982,8 @@
       <description>Skórzany komplet w brązie: kozaki Wiola do kolana i pleciona kopertówka. Razem taniej niż osobno.</description>
       <link>https://www.italy-shop.eu/Skorzany-komplet-kozaki-Wiola-i-pleciona-kopertowka-braz-p425</link>
       <g:id>425</g:id>
-      <g:price>1427.15 PLN</g:price>
-      <g:sale_price>1284.44 PLN</g:sale_price>
+      <g:price>1679.00 PLN</g:price>
+      <g:sale_price>1511.10 PLN</g:sale_price>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -10201,8 +10009,6 @@
       <g:id>308_45</g:id>
       <g:item_group_id>308</g:item_group_id>
       <g:price>479.00 PLN</g:price>
-      <g:sale_price>407.15 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Leather Country</g:brand>
@@ -13247,8 +13053,6 @@
       <g:id>464_52</g:id>
       <g:item_group_id>464</g:item_group_id>
       <g:price>540.00 PLN</g:price>
-      <g:sale_price>459.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-28T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Leather Country</g:brand>
@@ -13282,8 +13086,6 @@
       <g:id>464_56</g:id>
       <g:item_group_id>464</g:item_group_id>
       <g:price>540.00 PLN</g:price>
-      <g:sale_price>459.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-28T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Leather Country</g:brand>
@@ -13317,8 +13119,6 @@
       <g:id>464_72</g:id>
       <g:item_group_id>464</g:item_group_id>
       <g:price>540.00 PLN</g:price>
-      <g:sale_price>459.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-28T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Leather Country</g:brand>
@@ -13352,8 +13152,6 @@
       <g:id>464_85</g:id>
       <g:item_group_id>464</g:item_group_id>
       <g:price>540.00 PLN</g:price>
-      <g:sale_price>459.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-28T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Leather Country</g:brand>
@@ -15296,8 +15094,6 @@
       <g:id>435_52_40</g:id>
       <g:item_group_id>435</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -15327,8 +15123,6 @@
       <g:id>435_52_41</g:id>
       <g:item_group_id>435</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -15358,8 +15152,6 @@
       <g:id>435_52_42</g:id>
       <g:item_group_id>435</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -15389,8 +15181,6 @@
       <g:id>435_52_43</g:id>
       <g:item_group_id>435</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -15420,8 +15210,6 @@
       <g:id>435_52_44</g:id>
       <g:item_group_id>435</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -15451,8 +15239,6 @@
       <g:id>394_59_40</g:id>
       <g:item_group_id>394</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-27T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -15480,8 +15266,6 @@
       <g:id>394_59_41</g:id>
       <g:item_group_id>394</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-27T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -15509,8 +15293,6 @@
       <g:id>394_59_42</g:id>
       <g:item_group_id>394</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-27T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -15538,8 +15320,6 @@
       <g:id>394_59_43</g:id>
       <g:item_group_id>394</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-27T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -15567,8 +15347,6 @@
       <g:id>394_59_44</g:id>
       <g:item_group_id>394</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-27T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -15596,8 +15374,6 @@
       <g:id>395_72_40</g:id>
       <g:item_group_id>395</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -15625,8 +15401,6 @@
       <g:id>395_72_41</g:id>
       <g:item_group_id>395</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -15654,8 +15428,6 @@
       <g:id>395_72_42</g:id>
       <g:item_group_id>395</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -15683,8 +15455,6 @@
       <g:id>395_72_43</g:id>
       <g:item_group_id>395</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -15712,8 +15482,6 @@
       <g:id>395_72_44</g:id>
       <g:item_group_id>395</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
-      <g:sale_price>926.50 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -15876,8 +15644,6 @@
       <g:id>399_72_40</g:id>
       <g:item_group_id>399</g:item_group_id>
       <g:price>1200.00 PLN</g:price>
-      <g:sale_price>1020.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -15909,8 +15675,6 @@
       <g:id>399_72_41</g:id>
       <g:item_group_id>399</g:item_group_id>
       <g:price>1200.00 PLN</g:price>
-      <g:sale_price>1020.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -15942,8 +15706,6 @@
       <g:id>399_72_42</g:id>
       <g:item_group_id>399</g:item_group_id>
       <g:price>1200.00 PLN</g:price>
-      <g:sale_price>1020.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -15975,8 +15737,6 @@
       <g:id>399_72_43</g:id>
       <g:item_group_id>399</g:item_group_id>
       <g:price>1200.00 PLN</g:price>
-      <g:sale_price>1020.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -16008,8 +15768,6 @@
       <g:id>399_72_44</g:id>
       <g:item_group_id>399</g:item_group_id>
       <g:price>1200.00 PLN</g:price>
-      <g:sale_price>1020.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -16299,8 +16057,6 @@
       <g:id>429_52_40</g:id>
       <g:item_group_id>429</g:item_group_id>
       <g:price>1200.00 PLN</g:price>
-      <g:sale_price>1020.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -16334,8 +16090,6 @@
       <g:id>429_52_41</g:id>
       <g:item_group_id>429</g:item_group_id>
       <g:price>1200.00 PLN</g:price>
-      <g:sale_price>1020.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -16369,8 +16123,6 @@
       <g:id>429_52_42</g:id>
       <g:item_group_id>429</g:item_group_id>
       <g:price>1200.00 PLN</g:price>
-      <g:sale_price>1020.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -16404,8 +16156,6 @@
       <g:id>429_52_43</g:id>
       <g:item_group_id>429</g:item_group_id>
       <g:price>1200.00 PLN</g:price>
-      <g:sale_price>1020.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -16439,8 +16189,6 @@
       <g:id>429_52_44</g:id>
       <g:item_group_id>429</g:item_group_id>
       <g:price>1200.00 PLN</g:price>
-      <g:sale_price>1020.00 PLN</g:sale_price>
-      <g:sale_price_effective_date>2026-11-20T00:00:00+01:00/2026-11-30T23:59:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
