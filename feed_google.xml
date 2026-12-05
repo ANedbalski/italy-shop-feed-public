@@ -2899,6 +2899,8 @@
       <g:id>436_45_40</g:id>
       <g:item_group_id>436</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
+      <g:sale_price>1035.50 PLN</g:sale_price>
+      <g:sale_price_effective_date>2026-12-05T00:00:00+01:00/2026-12-09T00:00:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -2931,6 +2933,8 @@
       <g:id>436_45_41</g:id>
       <g:item_group_id>436</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
+      <g:sale_price>1035.50 PLN</g:sale_price>
+      <g:sale_price_effective_date>2026-12-05T00:00:00+01:00/2026-12-09T00:00:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -2963,6 +2967,8 @@
       <g:id>436_45_42</g:id>
       <g:item_group_id>436</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
+      <g:sale_price>1035.50 PLN</g:sale_price>
+      <g:sale_price_effective_date>2026-12-05T00:00:00+01:00/2026-12-09T00:00:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -2995,6 +3001,8 @@
       <g:id>436_45_43</g:id>
       <g:item_group_id>436</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
+      <g:sale_price>1035.50 PLN</g:sale_price>
+      <g:sale_price_effective_date>2026-12-05T00:00:00+01:00/2026-12-09T00:00:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -3027,6 +3035,8 @@
       <g:id>436_45_44</g:id>
       <g:item_group_id>436</g:item_group_id>
       <g:price>1090.00 PLN</g:price>
+      <g:sale_price>1035.50 PLN</g:sale_price>
+      <g:sale_price_effective_date>2026-12-05T00:00:00+01:00/2026-12-09T00:00:00+01:00</g:sale_price_effective_date>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Lestrosa</g:brand>
@@ -8971,7 +8981,7 @@
       <title>Torebka Leather Country</title>
       <description>Klasyczna torebka z miękkiej skóry naturalnej w eleganckich odcieniach ziemi. Prosty fason z funkcjonalnym wnętrzem i złotymi okuciami. Regulowany pasek pozwala nosić na ramieniu lub w dłoni.</description>
       <link>https://www.italy-shop.eu/Torebka-Leather-Country-p72</link>
-      <g:id>72_52</g:id>
+      <g:id>72_45</g:id>
       <g:item_group_id>72</g:item_group_id>
       <g:price>660.00 PLN</g:price>
       <g:availability>in stock</g:availability>
@@ -8979,10 +8989,36 @@
       <g:brand>Leather Country</g:brand>
       <g:google_product_category>3032</g:google_product_category>
       <g:product_type>Torebki</g:product_type>
-      <g:image_link>https://www.italy-shop.eu/images/ly453/7000-8000/Torebka-Leather-Country_%5B7137%5D_1200.jpg</g:image_link>
-      <g:additional_image_link>https://www.italy-shop.eu/images/ly453/7000-8000/Torebka-Leather-Country_%5B7137%5D_1200.jpg</g:additional_image_link>
-      <g:additional_image_link>https://www.italy-shop.eu/images/ly453/7000-8000/Torebka-Leather-Country_%5B7138%5D_1200.jpg</g:additional_image_link>
-      <g:color>Brązowy</g:color>
+      <g:image_link>https://www.italy-shop.eu/images/ly453/2000-3000/Torebka-Leather-Country_%5B2519%5D_1200.jpg</g:image_link>
+      <g:additional_image_link>https://www.italy-shop.eu/images/ly453/2000-3000/Torebka-Leather-Country_%5B2519%5D_1200.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.italy-shop.eu/images/ly453/2000-3000/Torebka-Leather-Country_%5B2520%5D_1200.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.italy-shop.eu/images/ly453/1000-2000/Torebka-Leather-Country_%5B1342%5D_1200.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.italy-shop.eu/images/ly453/2000-3000/Torebka-Leather-Country_%5B2960%5D_1200.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.italy-shop.eu/images/ly453/2000-3000/Torebka-Leather-Country_%5B2524%5D_1200.jpg</g:additional_image_link>
+      <g:color>Czarny</g:color>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:custom_label_0>other</g:custom_label_0>
+    </item>
+    <item>
+      <title>Torebka Leather Country</title>
+      <description>Klasyczna torebka z miękkiej skóry naturalnej w eleganckich odcieniach ziemi. Prosty fason z funkcjonalnym wnętrzem i złotymi okuciami. Regulowany pasek pozwala nosić na ramieniu lub w dłoni.</description>
+      <link>https://www.italy-shop.eu/Torebka-Leather-Country-p72</link>
+      <g:id>72_47</g:id>
+      <g:item_group_id>72</g:item_group_id>
+      <g:price>660.00 PLN</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Leather Country</g:brand>
+      <g:google_product_category>3032</g:google_product_category>
+      <g:product_type>Torebki</g:product_type>
+      <g:image_link>https://www.italy-shop.eu/images/ly453/2000-3000/Torebka-Leather-Country_%5B2960%5D_1200.jpg</g:image_link>
+      <g:additional_image_link>https://www.italy-shop.eu/images/ly453/2000-3000/Torebka-Leather-Country_%5B2519%5D_1200.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.italy-shop.eu/images/ly453/2000-3000/Torebka-Leather-Country_%5B2520%5D_1200.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.italy-shop.eu/images/ly453/1000-2000/Torebka-Leather-Country_%5B1342%5D_1200.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.italy-shop.eu/images/ly453/2000-3000/Torebka-Leather-Country_%5B2960%5D_1200.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.italy-shop.eu/images/ly453/2000-3000/Torebka-Leather-Country_%5B2524%5D_1200.jpg</g:additional_image_link>
+      <g:color>Beżowy</g:color>
       <g:age_group>adult</g:age_group>
       <g:gender>female</g:gender>
       <g:custom_label_0>other</g:custom_label_0>
